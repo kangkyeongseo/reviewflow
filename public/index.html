@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f6f2">
+  <title>ReviewFlow — 리뷰 콘텐츠 스튜디오</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <a href="/" class="brand"><span class="brand-icon">r<span>↗</span></span> ReviewFlow<span class="brand-dot">.</span></a>
+    <div class="workspace-label">내 작업 공간</div>
+    <button id="new-project" class="primary sidebar-new">＋ 새 리뷰 만들기</button>
+    <div id="projects" class="project-list" aria-label="리뷰 프로젝트"></div>
+    <div class="sidebar-footer"><span class="status-dot"></span> 개인 리뷰 스튜디오</div>
+  </aside>
+  <main>
+    <header class="topbar"><span>콘텐츠 스튜디오</span><span class="platform"><span class="naver">N</span> 네이버 블로그</span></header>
+    <div id="notice" role="status" aria-live="polite" hidden></div>
+    <div id="workspace"></div>
+  </main>
+  <dialog id="create-dialog">
+    <form id="create-form">
+      <div class="dialog-header"><h2>새로운 리뷰</h2><button type="button" id="close-dialog" class="icon-button" aria-label="닫기">×</button></div>
+      <label for="project-name">리뷰 대상</label><input id="project-name" name="name" required maxlength="100" placeholder="예: 성수동 브런치 카페">
+      <label for="project-kind">리뷰 유형</label><select id="project-kind" name="kind"><option value="restaurant">식당·카페</option><option value="product">제품</option></select>
+      <button class="primary" type="submit">프로젝트 만들기</button>
+    </form>
+  </dialog>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
